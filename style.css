@@ -80,6 +80,14 @@ p {
   margin: 0 0 4px;
 }
 
+ul { padding-left: 20px; }
+
+li {
+  color: var(--text-secondary);
+  font-size: 15px;
+  margin: 0 0 4px;
+}
+
 a { color: var(--accent); }
 
 .card {
